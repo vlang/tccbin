@@ -113,7 +113,7 @@
       "path": "build_on_date.txt",
       "kind": "file",
       "git_mode": "100644",
-      "sha256": "339294d7e1d47df31c4bbba668c23ca1523c290b684fe233d0aaabefd276d275",
+      "sha256": "d851ae870bf59326a26505555e2a1aef05a2f0282b5df272cd25b530e39456b2",
       "symlink_target": null,
       "provenance": {
         "status": "incomplete",
@@ -197,7 +197,7 @@
       "path": "lib/bcheck.o",
       "kind": "file",
       "git_mode": "100644",
-      "sha256": "f2fb4c3c5a7ad8ecbedc79656d5d1e50db7169c7aa6dea5e0d0f7dcedff2182a",
+      "sha256": "37ab2aab81c38eb931e79ff29e00d75f4a191aa55f21b700970c55db52c741aa",
       "symlink_target": null,
       "provenance": {
         "status": "incomplete",
@@ -218,7 +218,7 @@
       "path": "lib/bcheck_run.o",
       "kind": "file",
       "git_mode": "100644",
-      "sha256": "f2fb4c3c5a7ad8ecbedc79656d5d1e50db7169c7aa6dea5e0d0f7dcedff2182a",
+      "sha256": "37ab2aab81c38eb931e79ff29e00d75f4a191aa55f21b700970c55db52c741aa",
       "symlink_target": null,
       "provenance": {
         "status": "incomplete",
@@ -953,7 +953,7 @@
       "path": "lib/libtcc.a",
       "kind": "file",
       "git_mode": "100644",
-      "sha256": "83a97a0cea54b9a8ed99d053ef65209f97496d0d49ddf82c238ba5c67127ae61",
+      "sha256": "6a7f6e888f217ef493cac60e214f09ba485d5e16e8e9fe4cccb71e8734fac79c",
       "symlink_target": null,
       "provenance": {
         "status": "incomplete",
@@ -1016,7 +1016,7 @@
       "path": "share/man/man1/tcc.1",
       "kind": "file",
       "git_mode": "100644",
-      "sha256": "40d533889973c64eb3ce2636f7aa2739eaa6afbb7cc360da931732207a5d94cd",
+      "sha256": "5b0e58e0c195e2b6acb275f29e86c8930af26708e78840a06c943d8d0fb78649",
       "symlink_target": null,
       "provenance": {
         "status": "incomplete",
@@ -1039,7 +1039,7 @@
       "path": "tcc.exe",
       "kind": "executable",
       "git_mode": "100755",
-      "sha256": "85f911e9fcbd43d49c071499e459adaf2c34809dfa840131b5883602ddca3a59",
+      "sha256": "f0657689aa450391398054acbb72e0d7c5399c67c985544efd6f1327d472f227",
       "symlink_target": null,
       "provenance": {
         "status": "incomplete",
